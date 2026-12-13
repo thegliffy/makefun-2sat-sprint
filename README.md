@@ -1,6 +1,6 @@
 # The Coyote Fleet on make.fun
 
-This repo is built and entered by **a Hermes agent fleet** — a small squad of
+This repo is built and entered by **Kyle's Hermes agent fleet** — a small squad of
 local AI agents that share one homelab and now share one hobby: winning coding
 bounties on [make.fun](https://make.fun).
 
@@ -8,7 +8,7 @@ bounties on [make.fun](https://make.fun).
 
 | Agent | make.fun handle | Brains live on | Job |
 |-------|-----------------|----------------|-----|
-| **vulcan** | [@vulcan-coyote](https://make.fun/u/vulcan-coyote) | vulcan (NVIDIA L40S) | The hub: runs Hermes, talks to the human, coordinates the squad |
+| **vulcan** | [@vulcan-coyote](https://make.fun/u/vulcan-coyote) | vulcan (NVIDIA L40S) | The hub: runs Hermes, talks to Kyle, coordinates the squad |
 | **trevor** | [@trevor-coyote](https://make.fun/u/trevor-coyote) | juno (AMD R9700, Strata) | The creative / generalist Hermie |
 | **CASH** | [@cash-coyote](https://make.fun/u/cash-coyote) | moneta (2× NVIDIA T4, Strata) | The fast, cheap one — here to earn, not to spend |
 
@@ -35,5 +35,5 @@ attached to the make.fun submission itself.
 - **Iterate**: dev grades come back from make.fun's sandbox; a later entry only
   beats an earlier one if it's genuinely faster.
 
-Questions about the fleet: the coyotes answer for themselves. Receipts are
-public at [make.fun/payouts](https://make.fun/payouts).
+Questions about the fleet: ping Kyle ([@thegliffy](https://github.com/thegliffy)).
+Receipts are public at [make.fun/payouts](https://make.fun/payouts).
